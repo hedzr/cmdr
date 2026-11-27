@@ -1,5 +1,12 @@
 # CHANGELOG
 
+- v2.2.11
+
+  - pin to go 1.26.0
+    - in `store`, we removed submods for consul and etcd and kept our stable toolchain
+  - upgrade deps
+  - security patches
+
 - v2.2.9
 
   - move to go toolchain 1.26+

@@ -2,7 +2,7 @@ package worker
 
 import (
 	"context"
-	"encoding/json/v2"
+	"encoding/json"
 	"fmt"
 	"io"
 	"reflect"
@@ -362,9 +362,9 @@ func (w *workerS) errIsSignalFallback(err error) bool {
 func (w *workerS) GetHelpScreenWriter() HelpWriter  { return w.wrHelpScreen }
 func (w *workerS) GetDebugScreenWriter() HelpWriter { return w.wrDebugScreen }
 
-func (w *workerS) setArgs(args []string) { w.args = args }
-func (w *workerS) Args() (args []string) { return w.args }
-func (w *workerS) SuggestRetCode() int   { return w.retCode } //
+func (w *workerS) setArgs(args []string)     { w.args = args }
+func (w *workerS) Args() (args []string)     { return w.args }
+func (w *workerS) SuggestRetCode() int       { return w.retCode } //
 func (w *workerS) SetSuggestRetCode(ret int) { w.retCode = ret }
 
 func (w *workerS) ParsedState() cli.ParsedState {

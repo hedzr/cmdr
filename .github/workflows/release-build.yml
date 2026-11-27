@@ -26,6 +26,8 @@ jobs:
           echo Tag $tag_name
           git checkout $tag_name
           echo "TAG_NAME=${tag_name}" >> $GITHUB_ENV
+          # description: consul requeting go 1.26.7 but our go.mod stay in 1.26.0
+          go work use
 
       - name: Build
         run: |
@@ -55,8 +57,14 @@ jobs:
             Cmdr.v2, an arg-parser, provides a different way to start your cli app easily.
 
             ${{ github.event.head_commit.message }}
-          files: |
-            ./*.zip
+          # files: |
+          #   ./*.zip
+          #
+          # This release was created by: ${{ github.event.sender.login }}
+          # Release of Store, a high-performance k-v store and hierarchical
+          # configuration set manager,
+          # built from commit ${{ env.SHORT_SHA }}, is now available.
+          #
           # # body: |
           # #   ${{ steps.read_release.outputs.RELEASE_BODY }}
           # body: |

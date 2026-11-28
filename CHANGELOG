@@ -4,6 +4,7 @@
 
   - pin to go 1.26.0
     - in `store`, we removed submods for consul and etcd and kept our stable toolchain
+  - fix `WithStore()` when giving a prefix array as `topLevelPrefix`
   - upgrade deps
   - security patches
 

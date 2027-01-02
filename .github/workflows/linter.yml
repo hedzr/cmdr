@@ -34,7 +34,7 @@ jobs:
       #     go work use
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
           args: --config=.github/linters/.golangci.yml
